@@ -1,14 +1,14 @@
 # Movement Speed
 
-With Dynamic Locomotion, CJ runs and sprints as fast as in the default game.
+With [Dynamic Locomotion](https://www.patreon.com/c/MrRealistic), CJ runs and sprints as fast as in the default game.
 
 An add-on for GTA San Andreas. It is part of [my custom GTA San Andreas mod set](https://github.com/Jorl17/gtasa-mods), the way in which I play the game. That repository lists all the parts.
 
 ## What you need
 
 - GTA San Andreas **1.0 US** (`gta_sa.exe`). Other versions have other addresses, and Steam and Rockstar copies must be downgraded first.
-- [Mod Loader](https://github.com/thelink2012/modloader) and an ASI loader.
-- Dynamic Locomotion, the build of 4 December 2026.
+- [Mod Loader](https://github.com/thelink2012/modloader) and an [ASI loader](https://github.com/ThirteenAG/Ultimate-ASI-Loader).
+- [Dynamic Locomotion](https://www.patreon.com/c/MrRealistic), the build of 4 December 2026.
 
 ## Install
 
