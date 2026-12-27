@@ -33,13 +33,13 @@ With [Settings Menu](https://github.com/Jorl17/gtasa-settings-menu) you can chan
 
 ## How it works
 
-**The problem.** Dynamic Locomotion moves CJ exactly as far as its recorded animations do, and those are slower than the animations of the original game.
+**The problem.** [Dynamic Locomotion](https://www.patreon.com/c/MrRealistic) moves CJ exactly as far as its recorded animations do, and those are slower than the animations of the original game.
 
 **Speed.** We play the animations faster while he runs or sprints. The target is the speed of the original game for his build and for what he carries, for example 5.7 m/s for running and 9.6 m/s for sprinting. Tapping the sprint button makes him faster than holding it, as in the original game. Walking, starting, stopping, turning, crouching and aiming stay as they are.
 
 **Longer steps.** In a sprint, it looks unnatural when only the legs move faster. There we play the animation only a little faster and make his steps longer. We move the bones just before he is drawn. The calculation is in `stride.h`.
 
-The log contains the speeds that CJ reached. A plugin that changes our settings while the game runs can call the exported function `AppRecipes_ReadSettings` afterwards.
+The log contains the speeds that CJ reached. A plugin that changes our settings while the game runs, such as [Settings Menu](https://github.com/Jorl17/gtasa-settings-menu), can call the exported function `AppRecipes_ReadSettings` afterwards.
 
 ### Addresses in gta_sa.exe 1.0 US
 
@@ -67,7 +67,7 @@ The offsets count from the start of the loaded file:
 
 ## Build and tests
 
-Put the `bin` folder of llvm-mingw in `PATH` and run this in a shell such as Git Bash:
+Put the `bin` folder of [llvm-mingw](https://github.com/mstorsjo/llvm-mingw) in `PATH` and run this in a shell such as [Git Bash](https://git-scm.com/downloads):
 
     sh build.sh
 
