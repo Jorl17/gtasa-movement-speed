@@ -33,7 +33,7 @@ With [Settings Menu](https://github.com/Jorl17/gtasa-settings-menu) you can chan
 
 ## How it works
 
-**The problem.** [Dynamic Locomotion](https://www.patreon.com/c/MrRealistic) moves CJ exactly as far as its recorded animations do, and those are slower than the animations of the original game.
+**The problem.** [Dynamic Locomotion](https://www.patreon.com/c/MrRealistic) moves CJ exactly as far as in the recorded animations, and those are slower than the animations of the original game.
 
 **Speed.** We play the animations faster while he runs or sprints. The target is the speed of the original game for his build and for what he carries, for example 5.7 m/s for running and 9.6 m/s for sprinting. Tapping the sprint button makes him faster than holding it, as in the original game. Walking, starting, stopping, turning, crouching and aiming stay as they are.
 
